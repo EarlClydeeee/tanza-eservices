@@ -1,0 +1,3 @@
+@use('App\Enums\RequestStatus')
+<x-shell title="Staff overview"><div class="h1row"><h1>{{ $office->name }}</h1></div><div class="counts">@foreach ([RequestStatus::Submitted, RequestStatus::InReview, RequestStatus::ForPayment, RequestStatus::Ready] as $s)<a href="{{ route('staff.requests', ['status' => $s->value]) }}"><b class="num">{{ $counts[$s->value] ?? 0 }}</b>{{ $s === RequestStatus::Submitted ? 'New requests' : $s->label() }}</a>@endforeach</div>
+<section class="block"><div class="between"><h2>Waiting for review</h2><a href="{{ route('staff.requests') }}">See all requests</a></div>@if ($waiting->isNotEmpty())<x-staff-table :requests="$waiting" />@else<p class="muted">Nothing is waiting. New requests will show here.</p>@endif</section></x-shell>

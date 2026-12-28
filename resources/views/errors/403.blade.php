@@ -1,0 +1,1 @@
+<x-layout title="You cannot open this page"><x-head title="You cannot open this page" text="The link may have expired. Go back and try again." /><div class="wrap body row"><a class="btn" href="/">Go to home</a><a class="btn alt" href="{{ route('services') }}">See all services</a></div></x-layout>

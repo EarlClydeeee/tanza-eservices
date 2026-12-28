@@ -1,0 +1,1 @@
+<x-layout title="We could not find that page"><x-head title="We could not find that page" text="The link may be old or mistyped." /><div class="wrap body row"><a class="btn" href="/">Go to home</a><a class="btn alt" href="{{ route('services') }}">See all services</a></div></x-layout>

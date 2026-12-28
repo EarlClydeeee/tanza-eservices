@@ -1,0 +1,1 @@
+<x-layout title="News and announcements"><x-head title="News and announcements" text="Schedules, deadlines, and program updates from municipal offices." :crumbs="['News' => null]" /><div class="wrap body">@include('public.news-list')<x-pager :pages="$news" /></div></x-layout>

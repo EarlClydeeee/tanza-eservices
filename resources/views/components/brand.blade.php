@@ -1,0 +1,1 @@
+<a class="brand" href="/"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#8fd3f7"/><path d="M0 24.5c8-5 16-5 24 0s16 5 24 0A24 24 0 0 1 0 24.500z" fill="#0a7a45"/><path d="M12 11h24v7h-8.400v20h-7.200V18H12z" fill="#fff"/></svg><span>Tanza <em>e-Services</em></span></a>

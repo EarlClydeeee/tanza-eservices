@@ -1,0 +1,1 @@
+<span class="chip {{ ['paid' => 'g', 'unpaid' => 'a', 'pending' => '', 'failed' => 'r', 'review' => 'a'][$value] ?? '' }}">{{ ['void' => 'Cancelled', 'review' => 'To check'][$value] ?? ucfirst($value) }}</span>

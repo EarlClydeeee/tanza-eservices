@@ -1,0 +1,1660 @@
+{
+  "categories": {
+    "id": "Tanza ID",
+    "permits": "Clearances, permits, and zoning",
+    "welfare": "Assistance, welfare, and facilities",
+    "finance": "Finance and taxation",
+    "health": "Health",
+    "school": "School and education",
+    "people": "People's corner",
+    "civic": "Community and civic services"
+  },
+  "barangays": [
+    "Amaya 1",
+    "Amaya 2",
+    "Amaya 3",
+    "Amaya 4",
+    "Amaya 5",
+    "Amaya 6",
+    "Amaya 7",
+    "Bagtas",
+    "Biga",
+    "Biwas",
+    "Bucal",
+    "Bunga",
+    "Calibuyo",
+    "Capipisa",
+    "Daang Amaya 1",
+    "Daang Amaya 2",
+    "Daang Amaya 3",
+    "Halayhay",
+    "Julugan 1",
+    "Julugan 2",
+    "Julugan 3",
+    "Julugan 4",
+    "Julugan 5",
+    "Julugan 6",
+    "Julugan 7",
+    "Julugan 8",
+    "Lambingan",
+    "Mulawin",
+    "Paradahan 1",
+    "Paradahan 2",
+    "Poblacion 1",
+    "Poblacion 2",
+    "Poblacion 3",
+    "Poblacion 4",
+    "Punta 1",
+    "Punta 2",
+    "Sahud Ulan",
+    "Sanja Mayor",
+    "Santol",
+    "Tanauan",
+    "Tres Cruses"
+  ],
+  "offices": [
+    "Business Permits and Licensing Office",
+    "Community Affairs Office",
+    "Disaster Risk Reduction and Management Office",
+    "Gender and Development Office",
+    "General Services Office",
+    "Human Resource Management Office",
+    "Livelihood Office",
+    "Local Economic and Investment Office",
+    "Market Office",
+    "Municipal Assessor's Office",
+    "Municipal Civil Registrar",
+    "Municipal Engineering Office",
+    "Municipal Health Office",
+    "Municipal Housing Office",
+    "Municipal Library",
+    "Municipal Planning and Development Office",
+    "Municipal Social Welfare and Development Office",
+    "Municipal Treasurer's Office",
+    "Municipal Veterinary Office",
+    "Office of the Building Official",
+    "Persons with Disability Affairs Office",
+    "Prosecutor's Office",
+    "Public Assistance Desk",
+    "Public Information Office",
+    "Sangguniang Bayan Secretariat",
+    "Scholarship Office",
+    "Tanza ID Office",
+    "Traffic Management Office"
+  ],
+  "services": [
+    {
+      "slug": "tanza-id",
+      "name": "Tanza ID application",
+      "category": "id",
+      "icon": "id-card",
+      "kind": "apply",
+      "description": "Get the resident ID used to apply for municipal services and assistance.",
+      "office": "Tanza ID Office",
+      "processing_days": 7,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        },
+        {
+          "label": "Barangay clearance or proof of address",
+          "optional": false
+        },
+        {
+          "label": "Recent ID photo",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "application_type",
+          "label": "Application type",
+          "type": "select",
+          "options": [
+            "New ID",
+            "Renewal",
+            "Replacement"
+          ],
+          "required": true
+        },
+        {
+          "key": "emergency_contact_name",
+          "label": "Emergency contact name",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "emergency_contact_number",
+          "label": "Emergency contact number",
+          "type": "tel",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": true
+    },
+    {
+      "slug": "id-query",
+      "name": "Tanza ID status",
+      "category": "id",
+      "icon": "scan-search",
+      "kind": "browse",
+      "description": "Check whether your Tanza ID is being processed, ready, or released.",
+      "office": "Tanza ID Office",
+      "processing_days": 0,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [],
+      "fields": [],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "building-permit",
+      "name": "Building permit",
+      "category": "permits",
+      "icon": "building-2",
+      "kind": "apply",
+      "description": "Apply for a permit to build, extend, renovate, or demolish a structure.",
+      "office": "Office of the Building Official",
+      "processing_days": 15,
+      "fee_type": "fixed",
+      "fee_centavos": 250000,
+      "requirements": [
+        {
+          "label": "Land title or lease contract",
+          "optional": false
+        },
+        {
+          "label": "Signed building plans",
+          "optional": false
+        },
+        {
+          "label": "Bill of materials",
+          "optional": false
+        },
+        {
+          "label": "Tax declaration",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "type_of_work",
+          "label": "Type of work",
+          "type": "select",
+          "options": [
+            "New construction",
+            "Extension",
+            "Renovation",
+            "Demolition"
+          ],
+          "required": true
+        },
+        {
+          "key": "site_address",
+          "label": "Site address",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "barangay",
+          "label": "Barangay",
+          "type": "barangay",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "floor_area_in_square_meters",
+          "label": "Floor area in square meters",
+          "type": "number",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "business-permit",
+      "name": "Business permit",
+      "category": "permits",
+      "icon": "store",
+      "kind": "apply",
+      "description": "Register a new business or renew an existing permit.",
+      "office": "Business Permits and Licensing Office",
+      "processing_days": 3,
+      "fee_type": "assessed",
+      "fee_centavos": 150000,
+      "requirements": [
+        {
+          "label": "DTI, SEC, or CDA registration",
+          "optional": false
+        },
+        {
+          "label": "Barangay business clearance",
+          "optional": false
+        },
+        {
+          "label": "Lease contract or land title",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "application_type",
+          "label": "Application type",
+          "type": "select",
+          "options": [
+            "New",
+            "Renewal"
+          ],
+          "required": true
+        },
+        {
+          "key": "business_name",
+          "label": "Business name",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "line_of_business",
+          "label": "Line of business",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "barangay",
+          "label": "Barangay",
+          "type": "barangay",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": true
+    },
+    {
+      "slug": "health-cert",
+      "name": "Health certificate and sanitary permit",
+      "category": "permits",
+      "icon": "clipboard-plus",
+      "kind": "apply",
+      "description": "For food handlers, service workers, and business establishments.",
+      "office": "Municipal Health Office",
+      "processing_days": 2,
+      "fee_type": "fixed",
+      "fee_centavos": 20000,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        },
+        {
+          "label": "Laboratory results",
+          "optional": false
+        },
+        {
+          "label": "Employer or business details",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "what_do_you_need",
+          "label": "What do you need?",
+          "type": "select",
+          "options": [
+            "Health certificate",
+            "Sanitary permit"
+          ],
+          "required": true
+        },
+        {
+          "key": "employer_or_business_name",
+          "label": "Employer or business name",
+          "type": "text",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "market",
+      "name": "Market stall application",
+      "category": "permits",
+      "icon": "shopping-basket",
+      "kind": "apply",
+      "description": "Apply for, renew, or transfer a public market stall.",
+      "office": "Market Office",
+      "processing_days": 10,
+      "fee_type": "fixed",
+      "fee_centavos": 50000,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        },
+        {
+          "label": "Barangay clearance or proof of address",
+          "optional": false
+        },
+        {
+          "label": "Letter of intent",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "application_type",
+          "label": "Application type",
+          "type": "select",
+          "options": [
+            "New stall",
+            "Renewal",
+            "Transfer"
+          ],
+          "required": true
+        },
+        {
+          "key": "goods_to_be_sold",
+          "label": "Goods to be sold",
+          "type": "text",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "work-permit",
+      "name": "Occupational (work) permit",
+      "category": "permits",
+      "icon": "briefcase",
+      "kind": "apply",
+      "description": "Required for people employed by businesses in the municipality.",
+      "office": "Business Permits and Licensing Office",
+      "processing_days": 1,
+      "fee_type": "fixed",
+      "fee_centavos": 15000,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        },
+        {
+          "label": "Health certificate",
+          "optional": false
+        },
+        {
+          "label": "Certificate of employment",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "employer",
+          "label": "Employer",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "position",
+          "label": "Position",
+          "type": "text",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "zoning",
+      "name": "Zoning maps",
+      "category": "permits",
+      "icon": "map",
+      "kind": "browse",
+      "description": "See how land is classified before you buy, build, or open a business.",
+      "office": "Municipal Planning and Development Office",
+      "processing_days": 0,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [],
+      "fields": [],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "prosecutor",
+      "name": "Prosecutor's clearance",
+      "category": "permits",
+      "icon": "scale",
+      "kind": "apply",
+      "description": "Request a clearance showing whether you have a pending case with the prosecutor's office.",
+      "office": "Prosecutor's Office",
+      "processing_days": 3,
+      "fee_type": "fixed",
+      "fee_centavos": 10000,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        },
+        {
+          "label": "Recent ID photo",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "purpose",
+          "label": "Purpose",
+          "type": "text",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "alagang",
+      "name": "Alagang Tanza",
+      "category": "welfare",
+      "icon": "hand-heart",
+      "kind": "apply",
+      "description": "Medical, burial, and emergency assistance for residents in need.",
+      "office": "Municipal Social Welfare and Development Office",
+      "processing_days": 5,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        },
+        {
+          "label": "Barangay certificate of indigency",
+          "optional": false
+        },
+        {
+          "label": "Medical or funeral documents",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "type_of_assistance",
+          "label": "Type of assistance",
+          "type": "select",
+          "options": [
+            "Medical",
+            "Burial",
+            "Emergency"
+          ],
+          "required": true
+        },
+        {
+          "key": "tell_us_what_you_need",
+          "label": "Tell us what you need",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "pangkabuhayang",
+      "name": "Pangkabuhayang Tanza",
+      "category": "welfare",
+      "icon": "sprout",
+      "kind": "apply",
+      "description": "Livelihood support and starter capital for small ventures.",
+      "office": "Livelihood Office",
+      "processing_days": 15,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        },
+        {
+          "label": "Barangay clearance or proof of address",
+          "optional": false
+        },
+        {
+          "label": "Simple business plan",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "planned_or_current_livelihood",
+          "label": "Planned or current livelihood",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "tell_us_what_you_need",
+          "label": "Tell us what you need",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "housing",
+      "name": "Tanza Housing",
+      "category": "welfare",
+      "icon": "house",
+      "kind": "apply",
+      "description": "Apply for municipal housing programs and relocation support.",
+      "office": "Municipal Housing Office",
+      "processing_days": 30,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        },
+        {
+          "label": "Proof of income",
+          "optional": false
+        },
+        {
+          "label": "Family composition form",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "number_of_household_members",
+          "label": "Number of household members",
+          "type": "number",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "current_housing_situation",
+          "label": "Current housing situation",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "social-welfare",
+      "name": "Social welfare assistance",
+      "category": "welfare",
+      "icon": "users",
+      "kind": "apply",
+      "description": "Support for families, solo parents, and seniors.",
+      "office": "Municipal Social Welfare and Development Office",
+      "processing_days": 5,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        },
+        {
+          "label": "Barangay certificate of indigency",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "applying_as",
+          "label": "Applying as",
+          "type": "select",
+          "options": [
+            "Family in need",
+            "Solo parent",
+            "Senior citizen"
+          ],
+          "required": true
+        },
+        {
+          "key": "tell_us_what_you_need",
+          "label": "Tell us what you need",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "startup",
+      "name": "Startup Tanza Program",
+      "category": "welfare",
+      "icon": "rocket",
+      "kind": "apply",
+      "description": "Mentoring and grants for early-stage local startups.",
+      "office": "Local Economic and Investment Office",
+      "processing_days": 20,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Pitch deck",
+          "optional": false
+        },
+        {
+          "label": "Founder IDs",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "startup_name",
+          "label": "Startup name",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "what_does_it_do",
+          "label": "What does it do?",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "social-dev",
+      "name": "Social services development",
+      "category": "welfare",
+      "icon": "handshake",
+      "kind": "apply",
+      "description": "Training, community programs, and day care enrollment.",
+      "office": "Municipal Social Welfare and Development Office",
+      "processing_days": 5,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "program",
+          "label": "Program",
+          "type": "select",
+          "options": [
+            "Skills training",
+            "Day care enrollment",
+            "Community program"
+          ],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "investor",
+      "name": "Investor portal",
+      "category": "welfare",
+      "icon": "chart-line",
+      "kind": "apply",
+      "description": "Ask about sites, incentives, and requirements for investing in Tanza.",
+      "office": "Local Economic and Investment Office",
+      "processing_days": 3,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Company profile",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "company",
+          "label": "Company",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "industry",
+          "label": "Industry",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "tell_us_what_you_need",
+          "label": "Tell us what you need",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "smart-child",
+      "name": "Smart Child e-Habilin",
+      "category": "welfare",
+      "icon": "baby",
+      "kind": "apply",
+      "description": "Reserve a slot in a municipal child-minding center.",
+      "office": "Municipal Social Welfare and Development Office",
+      "processing_days": 2,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Child's birth certificate",
+          "optional": false
+        },
+        {
+          "label": "Immunization record",
+          "optional": false
+        },
+        {
+          "label": "Parent's valid ID",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "child_s_full_name",
+          "label": "Child's full name",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "preferred_start_date",
+          "label": "Preferred start date",
+          "type": "date",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "kabahagi",
+      "name": "Kabahagi application",
+      "category": "welfare",
+      "icon": "accessibility",
+      "kind": "apply",
+      "description": "Therapy and development services for children with disabilities.",
+      "office": "Persons with Disability Affairs Office",
+      "processing_days": 10,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Child's birth certificate",
+          "optional": false
+        },
+        {
+          "label": "Medical assessment",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "child_s_full_name",
+          "label": "Child's full name",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "service_needed",
+          "label": "Service needed",
+          "type": "select",
+          "options": [
+            "Physical therapy",
+            "Occupational therapy",
+            "Speech therapy",
+            "Not sure yet"
+          ],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "right-to-care",
+      "name": "Right to Care card",
+      "category": "welfare",
+      "icon": "heart-handshake",
+      "kind": "apply",
+      "description": "Lets LGBTQIA+ partners make medical decisions for each other.",
+      "office": "Gender and Development Office",
+      "processing_days": 7,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Valid IDs of both partners",
+          "optional": false
+        },
+        {
+          "label": "Notarized special power of attorney",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "partner_s_full_name",
+          "label": "Partner's full name",
+          "type": "text",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "real-property",
+      "name": "Real property services",
+      "category": "finance",
+      "icon": "file-search",
+      "kind": "apply",
+      "description": "Request a tax declaration, transfer of ownership, or property records.",
+      "office": "Municipal Assessor's Office",
+      "processing_days": 5,
+      "fee_type": "fixed",
+      "fee_centavos": 10000,
+      "requirements": [
+        {
+          "label": "Land title",
+          "optional": false
+        },
+        {
+          "label": "Latest tax receipt",
+          "optional": false
+        },
+        {
+          "label": "One valid government ID",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "request",
+          "label": "Request",
+          "type": "select",
+          "options": [
+            "Certified tax declaration",
+            "Transfer of ownership",
+            "Certificate of no improvement"
+          ],
+          "required": true
+        },
+        {
+          "key": "tax_declaration_number",
+          "label": "Tax declaration number",
+          "type": "text",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "business-tax",
+      "name": "Pay business tax",
+      "category": "finance",
+      "icon": "wallet",
+      "kind": "pay",
+      "description": "Look up and pay your business tax by permit number.",
+      "office": "Municipal Treasurer's Office",
+      "processing_days": 0,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [],
+      "fields": [],
+      "account_label": "Business permit number",
+      "online": false
+    },
+    {
+      "slug": "amilyar",
+      "name": "Pay real property tax (amilyar)",
+      "category": "finance",
+      "icon": "house-plus",
+      "kind": "pay",
+      "description": "Look up and pay amilyar by tax declaration number.",
+      "office": "Municipal Treasurer's Office",
+      "processing_days": 0,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [],
+      "fields": [],
+      "account_label": "Tax declaration number",
+      "online": true
+    },
+    {
+      "slug": "ovr",
+      "name": "Pay a traffic violation (OVR)",
+      "category": "finance",
+      "icon": "car",
+      "kind": "pay",
+      "description": "Settle an ordinance violation receipt or a traffic ticket.",
+      "office": "Traffic Management Office",
+      "processing_days": 0,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [],
+      "fields": [],
+      "account_label": "OVR or plate number",
+      "online": false
+    },
+    {
+      "slug": "medical-records",
+      "name": "Medical records",
+      "category": "health",
+      "icon": "file-heart",
+      "kind": "apply",
+      "description": "Request copies of your records from municipal health centers.",
+      "office": "Municipal Health Office",
+      "processing_days": 3,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        },
+        {
+          "label": "Authorization letter, if requesting for someone else",
+          "optional": true
+        }
+      ],
+      "fields": [
+        {
+          "key": "health_center_visited",
+          "label": "Health center visited",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "records_needed",
+          "label": "Records needed",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "vet",
+      "name": "Tanza Vet",
+      "category": "health",
+      "icon": "paw-print",
+      "kind": "apply",
+      "description": "Pet registration, anti-rabies vaccination, and spay or neuter.",
+      "office": "Municipal Veterinary Office",
+      "processing_days": 2,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Photo of your pet",
+          "optional": false
+        },
+        {
+          "label": "Vaccination card, if any",
+          "optional": true
+        }
+      ],
+      "fields": [
+        {
+          "key": "service",
+          "label": "Service",
+          "type": "select",
+          "options": [
+            "Pet registration",
+            "Anti-rabies vaccination",
+            "Spay or neuter"
+          ],
+          "required": true
+        },
+        {
+          "key": "pet_s_name",
+          "label": "Pet's name",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "type_of_pet",
+          "label": "Type of pet",
+          "type": "select",
+          "options": [
+            "Dog",
+            "Cat",
+            "Other"
+          ],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "library",
+      "name": "Tanza Public Library",
+      "category": "school",
+      "icon": "library",
+      "kind": "apply",
+      "description": "Get a library card or reserve a study space.",
+      "office": "Municipal Library",
+      "processing_days": 1,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "what_do_you_need",
+          "label": "What do you need?",
+          "type": "select",
+          "options": [
+            "Library card",
+            "Study space",
+            "Book reservation"
+          ],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "scholarship",
+      "name": "Tanza Scholarship Program",
+      "category": "school",
+      "icon": "graduation-cap",
+      "kind": "apply",
+      "description": "Financial support for senior high school and college students.",
+      "office": "Scholarship Office",
+      "processing_days": 20,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Certificate of enrollment",
+          "optional": false
+        },
+        {
+          "label": "Latest report card or grades",
+          "optional": false
+        },
+        {
+          "label": "Proof of household income",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "school",
+          "label": "School",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "course_or_strand",
+          "label": "Course or strand",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "year_level",
+          "label": "Year level",
+          "type": "text",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "research",
+      "name": "Research grants",
+      "category": "school",
+      "icon": "flask-conical",
+      "kind": "apply",
+      "description": "Funding for research that helps the municipality solve local problems.",
+      "office": "Municipal Planning and Development Office",
+      "processing_days": 30,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Research proposal",
+          "optional": false
+        },
+        {
+          "label": "Curriculum vitae",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "research_title",
+          "label": "Research title",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "short_summary",
+          "label": "Short summary",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "file-report",
+      "name": "File a report",
+      "category": "people",
+      "icon": "triangle-alert",
+      "kind": "report",
+      "description": "Report flooding, broken streetlights, potholes, garbage, or noise.",
+      "office": "Public Assistance Desk",
+      "processing_days": 3,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Photo",
+          "optional": true
+        }
+      ],
+      "fields": [
+        {
+          "key": "what_is_the_problem",
+          "label": "What is the problem?",
+          "type": "select",
+          "options": [
+            "Flooding or drainage",
+            "Streetlight",
+            "Road damage",
+            "Garbage",
+            "Noise",
+            "Other"
+          ],
+          "required": true
+        },
+        {
+          "key": "barangay",
+          "label": "Barangay",
+          "type": "barangay",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "street_or_landmark",
+          "label": "Street or landmark",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "describe_what_you_saw",
+          "label": "Describe what you saw",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": true
+    },
+    {
+      "slug": "request-info",
+      "name": "Request information",
+      "category": "people",
+      "icon": "info",
+      "kind": "report",
+      "description": "Ask for public documents or records held by the municipality.",
+      "office": "Public Information Office",
+      "processing_days": 15,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Photo",
+          "optional": true
+        }
+      ],
+      "fields": [
+        {
+          "key": "document_or_information_needed",
+          "label": "Document or information needed",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "how_will_you_use_it",
+          "label": "How will you use it?",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "request-service",
+      "name": "Request for service",
+      "category": "people",
+      "icon": "wrench",
+      "kind": "report",
+      "description": "Ask for tree trimming, declogging, hauling, or event support.",
+      "office": "General Services Office",
+      "processing_days": 5,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Photo",
+          "optional": true
+        }
+      ],
+      "fields": [
+        {
+          "key": "service_needed",
+          "label": "Service needed",
+          "type": "select",
+          "options": [
+            "Tree trimming",
+            "Drainage declogging",
+            "Bulky waste hauling",
+            "Event support"
+          ],
+          "required": true
+        },
+        {
+          "key": "barangay",
+          "label": "Barangay",
+          "type": "barangay",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "exact_location",
+          "label": "Exact location",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "details",
+          "label": "Details",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "employee",
+      "name": "Report a discourteous employee",
+      "category": "people",
+      "icon": "user-x",
+      "kind": "report",
+      "description": "Tell us about poor treatment at a municipal office. Your name stays with the reviewing office.",
+      "office": "Human Resource Management Office",
+      "processing_days": 7,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Photo",
+          "optional": true
+        }
+      ],
+      "fields": [
+        {
+          "key": "office_visited",
+          "label": "Office visited",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "date_of_visit",
+          "label": "Date of visit",
+          "type": "date",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "what_happened",
+          "label": "What happened?",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "establishment",
+      "name": "Report an establishment",
+      "category": "people",
+      "icon": "store",
+      "kind": "report",
+      "description": "Report a business that is unsafe, unsanitary, or operating without a permit.",
+      "office": "Business Permits and Licensing Office",
+      "processing_days": 7,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Photo",
+          "optional": true
+        }
+      ],
+      "fields": [
+        {
+          "key": "business_name",
+          "label": "Business name",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "barangay",
+          "label": "Barangay",
+          "type": "barangay",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "what_is_the_problem",
+          "label": "What is the problem?",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "open-data",
+      "name": "Tanza Open Data",
+      "category": "people",
+      "icon": "database",
+      "kind": "browse",
+      "description": "Browse and download public datasets from municipal offices.",
+      "office": "Municipal Planning and Development Office",
+      "processing_days": 0,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [],
+      "fields": [],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "ireport",
+      "name": "Tanza iReport",
+      "category": "people",
+      "icon": "megaphone",
+      "kind": "report",
+      "description": "Send a photo and location of an urgent issue from your phone.",
+      "office": "Disaster Risk Reduction and Management Office",
+      "processing_days": 1,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "Photo",
+          "optional": true
+        }
+      ],
+      "fields": [
+        {
+          "key": "barangay",
+          "label": "Barangay",
+          "type": "barangay",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "street_or_landmark",
+          "label": "Street or landmark",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "what_is_happening",
+          "label": "What is happening?",
+          "type": "textarea",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "open-infra",
+      "name": "Tanza Open Infra",
+      "category": "people",
+      "icon": "hard-hat",
+      "kind": "browse",
+      "description": "Follow the status of municipal roads, buildings, and drainage projects.",
+      "office": "Municipal Engineering Office",
+      "processing_days": 0,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [],
+      "fields": [],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "bayanihang",
+      "name": "Bayanihang Tanza",
+      "category": "civic",
+      "icon": "hand-helping",
+      "kind": "apply",
+      "description": "Volunteer for clean-ups, relief work, and community events.",
+      "office": "Community Affairs Office",
+      "processing_days": 2,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "how_would_you_like_to_help",
+          "label": "How would you like to help?",
+          "type": "select",
+          "options": [
+            "Clean-up drives",
+            "Relief operations",
+            "Teaching and tutoring",
+            "Events"
+          ],
+          "required": true
+        },
+        {
+          "key": "days_you_are_available",
+          "label": "Days you are available",
+          "type": "text",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    },
+    {
+      "slug": "civil-registry",
+      "name": "Civil registry services",
+      "category": "civic",
+      "icon": "file-text",
+      "kind": "apply",
+      "description": "Request certified copies of birth, marriage, or death records.",
+      "office": "Municipal Civil Registrar",
+      "processing_days": 3,
+      "fee_type": "per_copy",
+      "fee_centavos": 15000,
+      "requirements": [
+        {
+          "label": "One valid government ID",
+          "optional": false
+        },
+        {
+          "label": "Authorization letter, if requesting for someone else",
+          "optional": true
+        }
+      ],
+      "fields": [
+        {
+          "key": "document",
+          "label": "Document",
+          "type": "select",
+          "options": [
+            "Birth certificate",
+            "Marriage certificate",
+            "Death certificate",
+            "CENOMAR endorsement"
+          ],
+          "required": true
+        },
+        {
+          "key": "full_name_on_the_record",
+          "label": "Full name on the record",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "date_of_event",
+          "label": "Date of event",
+          "type": "date",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "number_of_copies",
+          "label": "Number of copies",
+          "type": "number",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": true
+    },
+    {
+      "slug": "cso",
+      "name": "Civil society organization accreditation",
+      "category": "civic",
+      "icon": "users-round",
+      "kind": "apply",
+      "description": "Accredit your organization to take part in local councils and programs.",
+      "office": "Sangguniang Bayan Secretariat",
+      "processing_days": 20,
+      "fee_type": "free",
+      "fee_centavos": 0,
+      "requirements": [
+        {
+          "label": "SEC or CDA registration",
+          "optional": false
+        },
+        {
+          "label": "List of officers",
+          "optional": false
+        },
+        {
+          "label": "Annual report",
+          "optional": false
+        }
+      ],
+      "fields": [
+        {
+          "key": "organization_name",
+          "label": "Organization name",
+          "type": "text",
+          "options": [],
+          "required": true
+        },
+        {
+          "key": "main_advocacy",
+          "label": "Main advocacy",
+          "type": "text",
+          "options": [],
+          "required": true
+        }
+      ],
+      "account_label": null,
+      "online": false
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+CREATE DATABASE tanza_test;
+CREATE DATABASE tanza_e2e_0;
+CREATE DATABASE tanza_e2e_1;
+CREATE DATABASE tanza_e2e_2;

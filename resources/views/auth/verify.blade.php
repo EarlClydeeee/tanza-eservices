@@ -1,0 +1,4 @@
+@php($user = auth()->user())
+<x-auth-layout title="Enter your code">
+@if ($pending)<p style="margin-bottom:16px">We sent a 6-digit code to {{ $pending->channel === 'sms' ? $user->mobile : $user->email }}. It works for 10 minutes.</p><form method="post" action="{{ route('verify') }}">@csrf<x-field name="code" label="Verification code" class="code" inputmode="numeric" maxlength="6" autocomplete="one-time-code" /><button class="btn" style="width:100%">Confirm</button></form>@else<p style="margin-bottom:16px">Choose where to get a code.</p>@endif
+<form method="post" action="{{ route('verify.send') }}" class="row" style="margin-top:20px">@csrf<button class="btn alt sm" name="channel" value="email">Send a code by email</button><button class="btn alt sm" name="channel" value="sms">Send a code by text</button></form></x-auth-layout>

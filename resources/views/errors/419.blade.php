@@ -1,0 +1,1 @@
+<x-layout title="This page was open too long"><x-head title="This page was open too long" text="Go back, reload the page, and try again." /><div class="wrap body row"><a class="btn" href="/">Go to home</a><a class="btn alt" href="{{ route('services') }}">See all services</a></div></x-layout>

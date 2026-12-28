@@ -1,0 +1,1 @@
+<x-layout title="Too many tries"><x-head title="Too many tries" text="Wait a minute, then try again." /><div class="wrap body row"><a class="btn" href="/">Go to home</a><a class="btn alt" href="{{ route('services') }}">See all services</a></div></x-layout>

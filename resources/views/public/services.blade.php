@@ -1,0 +1,1 @@
+<x-layout title="All services"><x-head title="All services" text="Search by name, or pick a department." :crumbs="['Services' => null]" /><div class="wrap body"><livewire:service-search /></div></x-layout>

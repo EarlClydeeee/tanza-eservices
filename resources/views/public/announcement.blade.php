@@ -1,0 +1,1 @@
+<x-layout :title="$item->title"><x-head :title="$item->title" :text="$item->topic.', '.$item->published_at->format('M j, Y')" :crumbs="['News' => route('news'), 'Announcement' => null]" /><div class="wrap body"><p class="pre" style="font-size:1.2rem">{{ $item->body }}</p><p style="margin-top:28px"><a href="{{ route('news') }}">Back to all announcements</a></p></div></x-layout>

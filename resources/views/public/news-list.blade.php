@@ -1,0 +1,1 @@
+@if (count($news))<ul class="news">@foreach ($news as $item)<li><span class="muted">{{ $item->published_at->format('M j, Y') }}</span><div><a href="{{ route('announcement', $item->id) }}">{{ $item->title }}</a><p class="muted">{{ $item->topic }}</p></div></li>@endforeach</ul>@else<p class="muted">No announcements yet.</p>@endif
