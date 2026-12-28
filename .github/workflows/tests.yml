@@ -1,0 +1,54 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [php, browser]
+    services:
+      db:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: tanza
+          POSTGRES_PASSWORD: tanza_local_only
+          POSTGRES_DB: tanza_test
+        ports: ['54329:5432']
+        options: --health-cmd "pg_isready -U tanza" --health-interval 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: pdo_pgsql, gd, intl, sodium, opcache
+          coverage: none
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: composer install --no-interaction --prefer-dist
+      - run: npm ci
+      - run: cp .env.example .env && php artisan key:generate
+      - if: matrix.suite == 'php'
+        run: |
+          composer audit
+          vendor/bin/pint --test
+          php artisan test --parallel
+      - if: matrix.suite == 'browser'
+        env:
+          PGPASSWORD: tanza_local_only
+        run: |
+          for i in 0 1 2; do psql -h 127.0.0.1 -p 54329 -U tanza -d tanza_test -c "CREATE DATABASE tanza_e2e_$i"; done
+          npm run build
+          npx playwright install --with-deps chromium
+          npm run e2e
